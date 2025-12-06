@@ -1,0 +1,8 @@
+Crie uma pasta no computador para organizar todos os arquivos da atividade;-ok
+Dentro dessa pasta, crie um arquivo chamado index.html e monte a estrutura básica de um documento HTML (<!DOCTYPE html>, <html>, <head>, <body>);-ok
+No <body> do arquivo index.html, adicione links para cada exercício da atividade, utilizando a tag <a>. Esses links permitirão abrir os arquivos individuais onde o código será testado;
+Para o Exercício 1, crie um arquivo chamado exercicio1.html, adicione a estrutura básica do HTML e inclua a tag <script> no <body>, onde ficará o código JavaScript do exercício;
+Escreva o código JavaScript dentro da tag <script> do arquivo exercicio1.html, utilizando condições (if, else if, else), entrada de dados com prompt() e exibição de mensagens com alert() conforme solicitado no exercício;
+Repita o processo para cada exercício da atividade: criar um novo arquivo HTML (ex.: exercicio2.html, exercicio3.html), montar a estrutura base do HTML e adicionar a tag <script> com o código JavaScript correspondente;
+Sempre que terminar um exercício, abra o arquivo HTML no navegador para testar o comportamento do código e verificar se tudo está funcionando corretamente.
+OBS.: Se houver qualquer dúvida durante a montagem dos arquivos, na gravação da aula há um exemplo completo mostrando exatamente como criar os HTMLs dos exercícios, como adicionar a tag <script> e como organizar a pasta da atividade. Basta acompanhar o vídeo para ver o processo passo a passo.
